@@ -1,0 +1,19 @@
+# Core UI
+streamlit>=1.35.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# LangChain / LangGraph
+langchain-core>=0.2.0
+langchain-openai>=0.1.0
+langgraph>=0.1.0
+
+# FAISS memory (optional — disable if not needed)
+langchain-community>=0.2.0
+langchain-huggingface>=0.0.3
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.0
+
+# PDF generation (optional — disable if not needed)
+reportlab>=4.2.0
